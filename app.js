@@ -11,7 +11,7 @@
   var GLYPH = { Aerodynamics: "✈", Spaceflight: "🛰", Experimental: "🌬", default: "⚙" };
   function glyph(p) { for (var i = 0; i < p.tags.length; i++) if (GLYPH[p.tags[i]]) return GLYPH[p.tags[i]]; return GLYPH.default; }
   function coverStyle(p) {
-    if (p.cover) return "background-image:url('" + esc(p.cover) + "')";
+    if (p.cover) return "background-image:url('" + esc(p.cover) + "');background-position:" + esc(p.coverPos || "center");
     var h = hue(p.slug);
     return "background:linear-gradient(135deg,hsl(" + h + " 55% 28%),hsl(" + ((h + 50) % 360) + " 60% 38%))";
   }
@@ -55,25 +55,73 @@
 
   function fact(label, v) { return v ? '<div class="fact"><small>' + label + "</small>" + esc(v) + "</div>" : ""; }
 
+  function media(g, title) {
+    if (g.video) {
+      return '<figure class="vid"><video src="' + esc(g.video) + '"' + (g.poster ? ' poster="' + esc(g.poster) + '"' : "") +
+        ' muted loop playsinline controls preload="metadata" aria-label="' + esc(g.caption || title) + '"></video><figcaption>' + esc(g.caption || "") + "</figcaption></figure>";
+    }
+    return '<figure class="fig"><a href="' + esc(g.src) + '" target="_blank" rel="noopener"><img loading="lazy" src="' + esc(g.src) + '" alt="' + esc(g.caption || title) + '"></a><figcaption>' + esc(g.caption || "") + "</figcaption></figure>";
+  }
+
+  function table(t) {
+    return '<div class="tbl-block"><h3>' + esc(t.title) + '</h3><div class="tbl-wrap"><table class="tbl"><thead><tr>' +
+      t.head.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      t.rows.map(function (r, ri) {
+        return "<tr" + (ri === t.highlight ? ' class="hl"' : "") + ">" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
+      }).join("") + "</tbody></table></div>" + (t.note ? '<p class="note">' + esc(t.note) + "</p>" : "") + "</div>";
+  }
+
   function detail(slug) {
     var i = LIST.findIndex(function (p) { return p.slug === slug; });
     if (i < 0) return '<p>Project not found. <a href="#/projects">Back to projects</a></p>';
     var p = LIST[i], prev = LIST[i - 1], next = LIST[i + 1];
-    var gal = p.gallery && p.gallery.length
-      ? '<h2>Gallery</h2><div class="gallery">' + p.gallery.map(function (g) {
-          return "<figure><img loading=\"lazy\" src=\"" + esc(g.src) + "\" alt=\"" + esc(g.caption || p.title) + "\"><figcaption>" + esc(g.caption || "") + "</figcaption></figure>";
-        }).join("") + "</div>"
-      : '<h2>Gallery</h2><div class="empty">Photos, CAD, and plots coming soon. Add files to <code>assets/projects/' + esc(p.slug) + "/</code> and list them in <code>data/projects.js</code>.</div>";
-    var links = p.links && p.links.length
-      ? '<h2>Links</h2><ul>' + p.links.map(function (l) { return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a></li>"; }).join("") + "</ul>" : "";
+    var h = "";
+
+    // stats strip
+    if (p.stats && p.stats.length) {
+      h += '<div class="statrow">' + p.stats.map(function (s) {
+        return '<div class="stat2"><b>' + esc(s.value) + "</b><span>" + esc(s.label) + "</span></div>";
+      }).join("") + "</div>";
+    }
+    // videos right after the summary
+    if (p.videos && p.videos.length) {
+      h += "<h2>" + esc(p.videosTitle || "In action") + '</h2><div class="media-row">' + p.videos.map(function (g) { return media(g, p.title); }).join("") + "</div>";
+    }
+    // story sections (or legacy bullet list)
+    if (p.sections && p.sections.length) {
+      h += '<div class="story">' + p.sections.map(function (s, n) {
+        return '<section class="step"><span class="num">' + (n + 1) + "</span><div><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p>" +
+          (s.points ? "<ul>" + s.points.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</div></section>";
+      }).join("") + "</div>";
+    } else if (p.highlights && p.highlights.length) {
+      h += "<h2>What I did</h2><ul>" + p.highlights.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    }
+    if (p.results && p.results.length) {
+      h += "<h2>" + (p.status === "Completed" ? "Results" : "Status & what's next") + '</h2><div class="callout"><ul>' +
+        p.results.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul></div>";
+    }
+    // design study: plot + table side by side, then drawings
+    if (p.study) {
+      var s = p.study;
+      h += "<h2>" + esc(s.title) + "</h2>" + (s.intro ? '<p class="sub">' + esc(s.intro) + "</p>" : "") +
+        '<div class="study-top">' + (s.plot ? media(s.plot, p.title) : "") + (s.table ? table(s.table) : "") + "</div>" +
+        (s.drawings && s.drawings.length ? '<div class="study-pair">' + s.drawings.map(function (g) { return media(g, p.title); }).join("") + "</div>" : "");
+    }
+    // legacy gallery / placeholder
+    if (p.gallery && p.gallery.length) {
+      h += "<h2>Gallery</h2><div class=\"gallery\">" + p.gallery.map(function (g) { return media(g, p.title); }).join("") + "</div>";
+    } else if (!p.videos && !p.study) {
+      h += '<h2>Gallery</h2><div class="empty">Photos, CAD, and plots coming soon. Add files to <code>assets/projects/' + esc(p.slug) + "/</code> and list them in <code>data/projects.js</code>.</div>";
+    }
+    if (p.links && p.links.length) {
+      h += "<h2>Links</h2><ul>" + p.links.map(function (l) { return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a></li>"; }).join("") + "</ul>";
+    }
+
     return '<article class="detail"><a class="back" href="#/projects">← All projects</a>' +
       '<div class="cover" style="' + coverStyle(p) + '"><span class="glyph" style="font-size:80px">' + (p.cover ? "" : glyph(p)) + "</span>" + badge(p) + "</div>" +
       "<h1>" + esc(p.title) + '</h1><p class="lede">' + esc(p.subtitle) + "</p>" +
       '<div class="facts">' + fact("Date", p.date) + fact("Context", p.context) + fact("My role", p.role) + fact("Team", p.team) + "</div>" +
-      "<p>" + esc(p.summary) + "</p>" + tags(p.tools.concat(p.tags)) +
-      "<h2>What I did</h2><ul>" + p.highlights.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" +
-      "<h2>" + (p.status === "Completed" ? "Results" : "Status & what's next") + '</h2><div class="callout"><ul>' +
-      p.results.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul></div>" + gal + links +
+      '<p class="summary">' + esc(p.summary) + "</p>" + tags(p.tools.concat(p.tags.filter(function (t) { return p.tools.indexOf(t) < 0; }))) + h +
       '<div class="pager"><span>' + (prev ? '<a href="#/project/' + esc(prev.slug) + '">← ' + esc(prev.title) + "</a>" : "") + "</span><span>" +
       (next ? '<a href="#/project/' + esc(next.slug) + '">' + esc(next.title) + " →</a>" : "") + "</span></div></article>";
   }

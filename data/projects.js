@@ -97,29 +97,80 @@ window.PROJECTS = [
   },
   {
     slug: "foam-glider",
-    title: "Foam Glider — TREE 17",
+    title: "Foam Glider",
     subtitle: "ASEN 2502 Introduction to Aeronautics",
     status: "Completed",
     date: "Spring 2026",
-    context: "Course project · Team \"Boulder PMs\" (6 students)",
-    role: "Individual aerodynamic design and MATLAB modeling; team build",
+    context: "Course project · Team Boulder PMs",
+    role: "Aerodynamic design and modeling",
     team: "6 students",
+    cover: "assets/projects/foam-glider/cover.jpg",
+    coverPos: "center 28%",
     tags: ["Aerodynamics", "MATLAB", "Fabrication", "Flight test"],
     tools: ["MATLAB", "Airfoil Tools", "Laser/CNC cutting", "GoPro"],
     summary:
-      "Designed and modeled a hand-launched glider in MATLAB, then worked with the team to scrap both finalist designs and build something simpler and more manufacturable. " +
-      "It's my favorite class so far.",
-    highlights: [
-      "TREE 17 (my individual design): Clark Y airfoil, aspect ratio 6.25, 4° dihedral per side, conventional tail. Modeled at about 170 m of glide at 9.21 m/s from a 14.5 m launch height.",
-      "Compared six candidate designs on lift/drag using XFOIL-derived polar data from Airfoil Tools, inside a course-provided MATLAB framework for wing geometry, lift, drag, induced drag, weight, and glide descent.",
-      "The team down-selected on paper to an E393 PM design for modeled glide range and payload protection. We then rebuilt from scratch with a simpler layout to cut fabrication risk.",
-      "Final glider: tapered rectangular fuselage and laser/CNC-cut foam wings held on with rubber bands so they can be swapped in the field.",
-      "No-electronics rule, so I solved pitch trim with taped flap hinges on the horizontal stabilizer: a simple fix that fit the constraint.",
-      "Flew with a GoPro payload and recovered the footage."
+      "A hand-launched foam glider, modeled in MATLAB and built by a team of six. " +
+      "Each of us modeled our own design, the team picked one on paper, and then we rebuilt around a simpler layout that was easier to make and repair.",
+    stats: [
+      { value: "Top 5", label: "of 40 groups" },
+      { value: "75 m", label: "glide on a windy day" },
+      { value: "100 m+", label: "on a separate flight" },
+      { value: "6", label: "designs modeled and compared" }
     ],
-    results: [
-      "Placed in the top 5 of 40 groups with a 75 m glide on a windy day. A separate flight on another day went over 100 m."
+    videosTitle: "Launch tests",
+    videos: [
+      { video: "assets/projects/foam-glider/balcony-launch.mp4", poster: "assets/projects/foam-glider/balcony-launch.jpg", caption: "Hand launch from a campus balcony" },
+      { video: "assets/projects/foam-glider/rooftop-launch.mp4", poster: "assets/projects/foam-glider/rooftop-launch.jpg", caption: "Hand launch from a rooftop" }
     ],
+    sections: [
+      {
+        title: "Design and model",
+        text:
+          "We modeled our designs in a course-provided MATLAB framework covering wing geometry, lift, drag, induced drag, weight, and glide descent. " +
+          "Mine, TREE 17, has a Clark Y airfoil, aspect ratio 6.25, 4° of dihedral per side, and a conventional tail. I chose the airfoil using XFOIL-derived polar data from Airfoil Tools. " +
+          "The model gave about 170 m of glide at 9.21 m/s from a 14.5 m launch."
+      },
+      {
+        title: "Compare and choose",
+        text:
+          "We reviewed each other's code and values, found no errors or outliers, and compared all six on estimated glide range and velocity. " +
+          "Designs that missed the glide-velocity requirement were cut, and the camera had to fit, which left two options. " +
+          "The team picked the E393 PM for its modeled range, then made a call to rebuild from scratch with a simpler layout to cut fabrication risk."
+      },
+      {
+        title: "Build and trim",
+        text:
+          "The final glider has a tapered rectangular fuselage and laser/CNC-cut foam wings held on with rubber bands, so they can be swapped in the field. " +
+          "With no electronics allowed, I solved pitch trim with taped flap hinges on the horizontal stabilizer. It flew with a GoPro on board, and we recovered the footage."
+      },
+      {
+        title: "Result",
+        text: "The team placed in the top 5 of 40 groups with a 75 m glide on a windy day. A separate flight on another day went over 100 m."
+      }
+    ],
+    results: [],
+    study: {
+      title: "Design study",
+      intro: "Modeled values from the team's Analysis of Alternatives. They are estimates for a 14.5 m launch height, not flight measurements.",
+      plot: { src: "assets/projects/foam-glider/best-glide-plots.jpg", caption: "Modeled best-glide paths for the six candidate designs" },
+      table: {
+        title: "Candidate designs",
+        head: ["Design", "Designer", "Glide range", "Velocity"],
+        rows: [
+          ["E393 PM (selected)", "Team pick", "267.4 m", "14.39 m/s"],
+          ["NA35 Eclipse", "Neil Adley", "240.5 m", "3.74 m/s"],
+          ["SD7037 Glidinator", "Caden Becker", "193.1 m", "8.06 m/s"],
+          ["AG35 RangeRunner", "Anton Livits", "190.7 m", "5.37 m/s"],
+          ["TREE 17", "Carlos Pierce", "169.5 m", "9.21 m/s"],
+          ["MH-32 Flatiron Cruiser", "Noah Formes", "159.1 m", "6.45 m/s"]
+        ],
+        highlight: 4
+      },
+      drawings: [
+        { src: "assets/projects/foam-glider/tree17-design.jpg", caption: "TREE 17, my design: dimensioned views and parameters" },
+        { src: "assets/projects/foam-glider/e393-selected-design.jpg", caption: "E393 PM, the team's pick (a teammate's design)" }
+      ]
+    },
     gallery: [],
     links: []
   },
