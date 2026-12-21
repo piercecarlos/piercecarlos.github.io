@@ -18,11 +18,11 @@ window.PROFILE = {
   school: "University of Colorado Boulder",
   degree: "B.S. Aerospace Engineering Sciences",
   grad: "Expected April 2028",
-  gpa: "3.10",
+  gpa: "3.11",
   location: "Boulder, CO",
   email: "piercecarlos007@gmail.com",
   linkedin: "https://www.linkedin.com/in/carlos-pierce-144872361",
-  resume: "", // e.g. "assets/Carlos_Pierce_Resume.pdf" once you drop a PDF in
+  resume: "assets/Carlos_Pierce_Resume.pdf",
   languages: "English / Spanish (bilingual)",
   skills: [
     { group: "CAD & Design", items: ["SolidWorks", "Design for 3D printing", "Laser/CNC cutting"] },
