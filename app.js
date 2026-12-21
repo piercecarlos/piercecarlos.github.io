@@ -107,10 +107,13 @@
         '<div class="study-top">' + (s.plot ? media(s.plot, p.title) : "") + (s.table ? table(s.table) : "") + "</div>" +
         (s.drawings && s.drawings.length ? '<div class="study-pair">' + s.drawings.map(function (g) { return media(g, p.title); }).join("") + "</div>" : "");
     }
+    if (p.photos && p.photos.length) {
+      h += "<h2>" + esc(p.photosTitle || "Photos") + '</h2><div class="media-row photos">' + p.photos.map(function (g) { return media(g, p.title); }).join("") + "</div>";
+    }
     // legacy gallery / placeholder
     if (p.gallery && p.gallery.length) {
       h += "<h2>Gallery</h2><div class=\"gallery\">" + p.gallery.map(function (g) { return media(g, p.title); }).join("") + "</div>";
-    } else if (!p.videos && !p.study) {
+    } else if (!p.videos && !p.study && !p.photos) {
       h += '<h2>Gallery</h2><div class="empty">Photos, CAD, and plots coming soon. Add files to <code>assets/projects/' + esc(p.slug) + "/</code> and list them in <code>data/projects.js</code>.</div>";
     }
     if (p.links && p.links.length) {

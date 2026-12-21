@@ -177,28 +177,93 @@ window.PROJECTS = [
   {
     slug: "balloon-payload",
     title: "High-Altitude Balloon Payload",
-    subtitle: "ASEN 1400 Gateway to Space — Team \"Freshies\"",
+    subtitle: "ASEN 1400 Gateway to Space · Team Freshies",
     status: "Completed",
     date: "Spring 2025",
-    context: "Freshman projects course · flown April 19, 2025",
-    role: "Structural build lead; Budget Manager",
+    context: "Freshman projects course · launched April 19, 2025",
+    role: "Structural build and Budget Manager",
     team: "8 students",
+    cover: "assets/projects/balloon-payload/concept-of-operations.jpg",
+    coverPos: "center top",
     tags: ["Spaceflight", "Electromechanical", "Testing", "Arduino"],
-    tools: ["Arduino Nano / Uno", "H-bridge", "3D printing", "GoPro"],
+    tools: ["Arduino Nano / Uno", "H-bridge motor control", "3D printing", "GoPro"],
     summary:
-      "An 8-person team built a balloon payload to test whether solar panels make more power in the stratosphere than on the ground. " +
-      "It carried an electromechanical system that deployed two panels at 12 km and retracted them before burst.",
-    highlights: [
-      "Deployment system: scissor-linkage arms on a lead screw and DC motor, unfolding two 60 × 110 mm solar panels from vertical to horizontal at 12 km and retracting before burst (about 26–30 km).",
-      "An Arduino Nano read a barometric altimeter and limit switches to drive the motor through an H-bridge. A separate Arduino Uno logged pressure, two temperatures, and acceleration to an SD card.",
-      "Three independent ways to confirm deployment: limit switch state, voltage readings, and GoPro footage.",
-      "Qualification testing: whip test (post-burst g-loads), 15–20 ft drop test (hard landing), stair-pitch test (post-landing drag), and full-length bench runs (90 min ascent, 45–60 min descent).",
-      "During testing the motor stripped through its foam mount. I redesigned it as a rigid 3D-printed mount, which held up under repeated stress tests.",
-      "My main hands-on work was the structural build: frame, deployment mechanism assembly, and mounting. As Budget Manager I tracked the hardware budget and approved order forms ($40.75 total, 931 g payload).",
-      "Presented at both PDR and CDR with the team."
+      "An eight-person freshman team built a balloon payload to test whether solar panels make more power in the stratosphere than on the ground. " +
+      "It carried a motorized scissor mechanism that unfolded two solar panels at altitude, then pulled them back in before the balloon burst.",
+    stats: [
+      { value: "12 km", label: "panels deploy at this altitude" },
+      { value: "931 g", label: "payload mass" },
+      { value: "$40.75", label: "hardware budget" },
+      { value: "3", label: "independent ways to confirm deployment" }
     ],
-    results: [
-      "Launched and recovered April 19, 2025. Data and GoPro footage came back intact. The payload's exterior was damaged on landing but the internal systems and data survived. That failure mode fed our lessons learned."
+    sections: [
+      {
+        title: "The question",
+        text:
+          "Do solar panels collect more energy in the upper atmosphere than on the ground? Thinner air, stronger sunlight, and no dust, pollution, or clouds should help. " +
+          "Cold helps too, until it gets too cold: panel performance may drop below about −40 °F, and the troposphere can reach −60 °F. " +
+          "We planned to compare voltage logged in flight against readings taken on the ground before launch."
+      },
+      {
+        title: "Design",
+        text:
+          "Two 60 × 110 mm panels ride on scissor-linkage arms driven by a lead screw and a DC motor. The arms fold the panels from vertical to horizontal at 12 km, then retract them before the balloon bursts so the mechanism isn't hit by the fall. " +
+          "We chose the scissor linkage over other options for its support and ease of motion, and the lead screw for reversible motion, low cost, and low mass.",
+        points: [
+          "An Arduino Nano reads a barometric altimeter and limit switches and drives the motor through an H-bridge.",
+          "A separate Arduino Uno with a balloon shield logs pressure, two temperatures, and acceleration to an SD card.",
+          "Electronics sit behind foam insulation on the opposite side of the box from the mechanism, which balances the weight and keeps them warm.",
+          "Deployment is confirmed three ways: limit switch state, solar panel voltage, and GoPro video."
+        ]
+      },
+      {
+        title: "Build and test",
+        text:
+          "The design changed a lot from the first sketches. We added two batteries, an accessible external control panel, and a slotted frame, and moved the motor parallel to the lead screw. " +
+          "Before launch the payload went through a whip test (post-burst g-loads), a 15–20 ft drop test (hard landing), a stair-pitch test (dragging after landing), and full-length bench runs of 90 minutes of ascent and 45–60 minutes of descent."
+      },
+      {
+        title: "A failure worth learning from",
+        text:
+          "In testing, the motor spun right through its foam support. Other pieces of foam failed the same way. " +
+          "I redesigned it as a rigid 3D-printed motor mount, which survived repeated stress tests."
+      },
+      {
+        title: "Launch and recovery",
+        text:
+          "The payload launched April 19, 2025. Both power lights were on after release. The payload and its data were recovered, although the exterior failed on landing and damaged part of the interior. " +
+          "Looking back, we'd start prototyping earlier, keep a more detailed schedule, ask experts for help sooner, and test more aggressively to match real flight conditions."
+      }
+    ],
+    results: [],
+    study: {
+      title: "Design details",
+      intro: "Figures from the team's design document and final presentation.",
+      plot: { src: "assets/projects/balloon-payload/cad-annotated.jpg", caption: "Final CAD with the foam removed for visibility: Arduinos, batteries, GoPro case, and deployment mechanism" },
+      table: {
+        title: "Ground voltage tests (before flight)",
+        head: ["Condition", "Panel voltage"],
+        rows: [
+          ["Sunny day", "about 3 V"],
+          ["Cloudy day", "about 0.8 V"],
+          ["Night", "about 0.1 V"],
+          ["Expected in flight", "about 1.3× sunny ground"]
+        ],
+        highlight: 3,
+        note: "The first three rows are measurements on the ground. The last row was our prediction. The measurable maximum was 4 V."
+      },
+      drawings: [
+        { src: "assets/projects/balloon-payload/cad-mechanism.jpg", caption: "The scissor linkage, lead screw, and motor" },
+        { src: "assets/projects/balloon-payload/block-diagram.jpg", caption: "Functional block diagram: sensors, data acquisition, batteries, and storage" }
+      ]
+    },
+    photosTitle: "Build, test, and recovery",
+    photos: [
+      { src: "assets/projects/balloon-payload/payload-built.jpg", caption: "The assembled payload on the scale before launch" },
+      { src: "assets/projects/balloon-payload/mechanism-wiring.jpg", caption: "The scissor mechanism and wiring during assembly" },
+      { src: "assets/projects/balloon-payload/whip-test.jpg", caption: "Whip test: simulating post-burst forces" },
+      { src: "assets/projects/balloon-payload/stair-test.jpg", caption: "Stair-pitch test: simulating dragging after landing" },
+      { src: "assets/projects/balloon-payload/recovered-payload.jpg", caption: "The recovered payload after landing" }
     ],
     gallery: [],
     links: []
