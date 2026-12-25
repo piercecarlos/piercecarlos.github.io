@@ -14,7 +14,7 @@ window.PROFILE = {
   intro:
     "I'm a junior in Aerospace Engineering Sciences at the University of Colorado Boulder. " +
     "I like projects where the design has to survive contact with reality: airfoil trade studies, " +
-    "balloon payloads, gliders, and a wind tunnel I'm building from scratch.",
+    "balloon payloads, gliders, and a wind tunnel I'm designing from scratch.",
   school: "University of Colorado Boulder",
   degree: "B.S. Aerospace Engineering Sciences",
   grad: "Expected April 2028",
@@ -69,31 +69,161 @@ window.PROJECTS = [
   },
   {
     slug: "wind-tunnel",
-    title: "Open-Circuit Subsonic Wind Tunnel",
-    subtitle: "Solo personal project — scratch-built",
+    title: "Low-Speed Wind Tunnel Design Study",
+    subtitle: "Solo personal project — bench-top open-circuit tunnel",
     status: "In progress",
-    date: "Ongoing",
+    date: "Ongoing (design phase)",
     context: "Independent project outside coursework",
     role: "Sole designer",
     team: "Solo",
+    cover: "assets/projects/wind-tunnel/test-section-assembled.png",
+    coverPos: "center",
     tags: ["Experimental", "Aerodynamics", "CAD", "Instrumentation"],
-    tools: ["SolidWorks", "Arduino", "MPXV7002DP", "Load cells"],
+    tools: ["SolidWorks", "Arduino", "Load cell + HX711", "SimScale (planned)"],
     summary:
-      "Designing a small open-circuit wind tunnel to validate airfoil lift and drag against XFOIL-derived predictions at Re ≈ 50,000. " +
-      "The design is about 50% complete in SolidWorks. Nothing has been fabricated yet.",
-    highlights: [
-      "Target envelope: Re ≈ 50,000, about 9.8 m/s in the test section at a 3 in reference chord.",
-      "Test section is complete in CAD: 3 in × 3 in internal cross-section, 1 in walls, removable roof panel for mounting models.",
-      "6:1 contraction ratio from settling chamber to test section.",
-      "Fan: AC Infinity Cloudline T4 (205 CFM, 223 Pa), sized with about 1.7× margin over the calculated flow rate to cover contraction and screen losses. PWM speed control lets me dial in the exact Reynolds number.",
-      "Instrumentation: Pitot-static tube with an MPXV7002DP pressure sensor, Arduino DAQ, and a two-axis flexure-decoupled dual load cell balance for lift and drag (in design).",
-      "Flow visualization with an ultrasonic water-vapor mister. I chose it over glycol fog for simplicity and cost, and accepted less crisp streaklines at higher speeds."
+      "I'm designing a bench-top open-circuit tunnel that could measure airfoil lift at Re 40,000 in Boulder air for under $500, with drag as a stretch goal. " +
+      "This is design only: nothing has been built, tested or simulated yet, and every performance figure below is a calculated estimate.",
+    stats: [
+      { value: "4 × 4 × 8 in", label: "test section (inside)" },
+      { value: "11.3 m/s", label: "nominal speed, Re 40,000" },
+      { value: "~54 Pa", label: "estimated total pressure loss" },
+      { value: "±4.7%", label: "estimated lift uncertainty at Cl = 0.5" }
+    ],
+    sections: [
+      {
+        title: "The problem",
+        text: "Design a tunnel that could measure airfoil lift at Re 40,000 in Boulder air, for under $500, with drag as a stretch goal.",
+        table: {
+          wrap: true,
+          head: ["Target", "Value"],
+          rows: [
+            ["Test section", "4 × 4 × 8 in"],
+            ["Wall thickness", "0.5 in per side"],
+            ["Airfoil", "2.5 in chord, 4 in span"],
+            ["Speed and airflow", "11.3 m/s, 248 CFM"],
+            ["Lift coefficient uncertainty", "±5% at Cl ≥ 0.5"],
+            ["Lift-curve slope (thin flat plate)", "within 10% of published low-Re data, after corrections"],
+            ["Speed uniformity", "±2% over the central 3 × 3 in"]
+          ]
+        }
+      },
+      {
+        title: "Key design decisions",
+        text: "A few choices shaped everything else, and each one has a cost.",
+        table: {
+          wrap: true,
+          head: ["Decision", "Why", "Trade-off"],
+          rows: [
+            ["Grew the test section from 3 × 3 to 4 × 4 in", "Chord/height drops from 0.83 to 0.63", "Needs a larger fan (248 vs 139 CFM)"],
+            ["Re 40,000 rather than 50,000", "Allows a small chord at an achievable speed in thin Boulder air", "Low-Re flow is sensitive to turbulence"],
+            ["Fan at the exit, pulling air through", "Fan swirl stays downstream of the model", "Room drafts enter the inlet"],
+            ["Lift first, drag as a stretch goal", "Drag is only about 1 gram-force", "No drag polar in the first version"],
+            ["Yarn tufts instead of a water mister", "Mist was likely to evaporate and risked the sensors", "Less detailed visualization"]
+          ]
+        }
+      },
+      {
+        title: "Layout",
+        text: "Concept layout of the whole tunnel. The force balance and fan body are placeholders.",
+        figures: [
+          { src: "assets/projects/wind-tunnel/layout.svg", caption: "Concept layout (design only, not built)" }
+        ]
+      },
+      {
+        title: "Test section CAD",
+        text: "My current SolidWorks assembly, designed for a 4 × 4 in inside: a body with a flange at each end, a lift-off roof panel with a handle, and a flat side window.",
+        figures: [
+          { src: "assets/projects/wind-tunnel/test-section-assembled.png", caption: "Assembled test section" },
+          { src: "assets/projects/wind-tunnel/test-section-exploded.png", caption: "Exploded view: the roof panel lifts out and the side window comes away from the body. The pitot slot and flange bolt holes are not yet modeled." },
+          { src: "assets/projects/wind-tunnel/first-prototype.png", caption: "My first SolidWorks test section (3 × 3 in) with removable roof. It was later revised to the 4 × 4 in design above." }
+        ]
+      },
+      {
+        title: "Sizing",
+        text:
+          "V = Re ν / c = 40,000 × 1.8×10⁻⁵ / 0.0635 = 11.3 m/s. " +
+          "Q = V A = 11.34 × 0.01032 = 0.117 m³/s = 248 CFM. " +
+          "Dynamic pressure q = ½ρV² ≈ 64 Pa (ρ ≈ 1.0 kg/m³). " +
+          "Lift at Cl = 1 is q c b ≈ 0.41 N, or about 42 gram-force."
+      },
+      {
+        title: "Contraction",
+        text:
+          "6:1 area ratio, from 9.8 in to 4 in square, 10 in long, with a fifth-order wall profile that has zero slope and curvature at both ends: " +
+          "h(x) = hᵢ − (hᵢ − hₑ)(10t³ − 15t⁴ + 6t⁵), with t = x / L.",
+        extra:
+          "I used a fifth-order polynomial wall profile, following Bell and Mehta [1], because it has zero slope and curvature at both ends, which helps avoid flow separation. " +
+          "Their study covered small, low-speed contractions with length-to-inlet-height ratios near 1, as here (1.02), but area ratios near 8 and exit aspect ratios near 5, unlike this 6:1 square design. " +
+          "Separation, including in the corners, still needs to be checked by simulation.",
+        figures: [
+          { src: "assets/projects/wind-tunnel/contraction.svg", caption: "Contraction wall profile. Steepest wall angle: 29°. Separation has not been checked by simulation." }
+        ]
+      },
+      {
+        title: "Pressure-loss budget",
+        text: "The hand budget comes to about 54 Pa at 248 CFM (69 Pa at top speed), within the 100 Pa limit.",
+        figures: [
+          { src: "assets/projects/wind-tunnel/loss-budget.svg", caption: "Pressure loss by component at 248 CFM. Loss coefficients are textbook-style assumptions, not measurements." }
+        ],
+        after:
+          "The candidate fan (AC Infinity Cloudline T6) is listed at 402–425 CFM and 503 Pa maximum. A straight-line approximation of its curve gives about 190 Pa at 248 CFM, so speed control should have room. The real fan curve still needs checking."
+      },
+      {
+        title: "Measurement plan",
+        text: "Speed, lift and wall corrections each have their own approach.",
+        points: [
+          "Speed: pitot-static tube in a sliding slot across the roof with a 500 Pa differential sensor, read by an Arduino.",
+          "Lift: the airfoil sits on a 6 mm aluminum rod through the side wall to a load cell and HX711 amplifier. A counterweight offsets model and rod weight, and a wind-off zero is taken at each angle. Estimated rod deflection is under 0.1 mm.",
+          "Uncertainty at Cl = 0.5: 0.5 gram-force on 21 (2.4%), dynamic pressure (4%) and area (0.5%) combine to about ±4.7%. This excludes wall-correction and angle errors.",
+          "Wall corrections (Allen and Vincenti, NACA Report 782): σ = (π²/48)(c/h)² = 0.080. For an airfoil with Cl = 1 and Cd = 0.05, the corrected lift is about 13% lower than measured (shape factor Λ ≈ 0.24 assumed)."
+        ]
+      },
+      {
+        title: "Simulation plan (SimScale, not yet run)",
+        text: "The full design will be modeled in SolidWorks, then checked with CFD in SimScale.",
+        table: {
+          wrap: true,
+          head: ["Study", "Question", "Pass condition"],
+          rows: [
+            ["Contraction and empty test section", "Is the flow uniform and attached?", "Speed within ±2% over the central 3 × 3 in; no separation"],
+            ["Diffuser", "Does the flow stay attached?", "No significant separation"],
+            ["Duct pressure loss", "Does the hand budget hold?", "Total of 100 Pa or less, with honeycomb and screen losses added by hand"],
+            ["Airfoil in free air and between walls (2D)", "How large are the wall effects?", "Compare the difference with the analytical correction"]
+          ]
+        },
+        after:
+          "Approach: model the duct without honeycomb, screens or fan, set the flow rate at the outlet, use symmetry and refine the mesh until results settle. " +
+          "The airfoil cases need a transition model because of the low Reynolds number. Simulation can check the aerodynamic design, but it does not replace testing."
+      },
+      {
+        title: "Limitations and risks",
+        text: "Where this design is weakest.",
+        points: [
+          "Large wall corrections; stall data will be least reliable.",
+          "Turbulence level cannot be measured with this equipment.",
+          "Small forces make the balance the highest-risk part.",
+          "No CFD results yet."
+        ]
+      },
+      {
+        title: "Next steps",
+        text: "In order:",
+        points: [
+          "Finish the full design in SolidWorks to the requirements above.",
+          "Run the SimScale studies and revise the geometry where they fail.",
+          "Check the loss budget against the real fan curve and detail the balance.",
+          "Optionally, build and test later."
+        ],
+        after: "Reference: [1] J. H. Bell and R. D. Mehta, Contraction Design for Small Low-Speed Wind Tunnels, NASA CR-177488, 1988. An AI assistant helped prepare the calculations, layout drawing and this write-up."
+      }
     ],
     results: [
-      "Still to design: contraction cone geometry, fan-to-settling-chamber transition, and the load-cell balance mount. Fabrication comes after that."
+      "Design only. Nothing has been built, tested or simulated, and all performance figures are calculated estimates."
     ],
     gallery: [],
-    links: []
+    links: [
+      { label: "Contraction Design for Small Low-Speed Wind Tunnels (NASA CR-177488)", url: "https://ntrs.nasa.gov/citations/19890004382" }
+    ]
   },
   {
     slug: "foam-glider",

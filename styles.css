@@ -137,3 +137,9 @@ figure video,figure img{width:100%;display:block}
 .photos{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .photos figure img{max-height:380px;object-fit:contain;background:#f1f3f5}
 .study-pair figure img{max-height:640px;object-fit:contain}
+
+/* project sections with inline figures / wrapped tables */
+.tbl.wrap th,.tbl.wrap td{white-space:normal;vertical-align:top}
+.sec-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:14px 0}
+.sec-figs figure img{background:#fff}
+.step .tbl-block{margin:14px 0}

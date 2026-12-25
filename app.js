@@ -64,7 +64,7 @@
   }
 
   function table(t) {
-    return '<div class="tbl-block"><h3>' + esc(t.title) + '</h3><div class="tbl-wrap"><table class="tbl"><thead><tr>' +
+    return '<div class="tbl-block">' + (t.title ? "<h3>" + esc(t.title) + "</h3>" : "") + '<div class="tbl-wrap"><table class="tbl' + (t.wrap ? " wrap" : "") + '"><thead><tr>' +
       t.head.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       t.rows.map(function (r, ri) {
         return "<tr" + (ri === t.highlight ? ' class="hl"' : "") + ">" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
@@ -91,7 +91,11 @@
     if (p.sections && p.sections.length) {
       h += '<div class="story">' + p.sections.map(function (s, n) {
         return '<section class="step"><span class="num">' + (n + 1) + "</span><div><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p>" +
-          (s.points ? "<ul>" + s.points.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</div></section>";
+          (s.points ? "<ul>" + s.points.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
+          (s.extra ? "<p>" + esc(s.extra) + "</p>" : "") +
+          (s.table ? table(s.table) : "") +
+          (s.figures && s.figures.length ? '<div class="sec-figs">' + s.figures.map(function (g) { return media(g, p.title); }).join("") + "</div>" : "") +
+          (s.after ? "<p>" + esc(s.after) + "</p>" : "") + "</div></section>";
       }).join("") + "</div>";
     } else if (p.highlights && p.highlights.length) {
       h += "<h2>What I did</h2><ul>" + p.highlights.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1290" font-family="Arial, sans-serif">
+<rect x="0.0" y="0.0" width="1200.0" height="1290.0" fill="#ffffff" stroke="#ffffff" stroke-width="1.5" stroke-dasharray=""/>
+<text x="30.0" y="36.0" font-size="22" text-anchor="start" font-weight="bold" fill="#1a1a1a">Bench-top wind tunnel: concept layout (design only, not built)</text>
+<text x="30.0" y="75.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1a1a1a">1. Side view, cut through the centerline (to scale)</text>
+<path d="M80.0,137.0 L200.0,137.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M200.0,137.0 L204.0,137.0 L208.0,137.1 L212.0,137.1 L216.0,137.3 L220.0,137.5 L224.0,137.9 L228.0,138.3 L232.0,138.9 L236.0,139.6 L240.0,140.4 L244.0,141.3 L248.0,142.4 L252.0,143.6 L256.0,145.0 L260.0,146.5 L264.0,148.1 L268.0,149.8 L272.0,151.6 L276.0,153.5 L280.0,155.4 L284.0,157.5 L288.0,159.5 L292.0,161.7 L296.0,163.8 L300.0,166.0 L304.0,168.2 L308.0,170.3 L312.0,172.5 L316.0,174.6 L320.0,176.6 L324.0,178.6 L328.0,180.5 L332.0,182.3 L336.0,184.0 L340.0,185.5 L344.0,187.0 L348.0,188.4 L352.0,189.6 L356.0,190.7 L360.0,191.6 L364.0,192.5 L368.0,193.2 L372.0,193.7 L376.0,194.2 L380.0,194.5 L384.0,194.7 L388.0,194.9 L392.0,195.0 L396.0,195.0 L400.0,195.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M400.0,195.0 L560.0,195.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M560.0,195.0 L810.0,175.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M80.0,333.0 L200.0,333.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M200.0,333.0 L204.0,333.0 L208.0,332.9 L212.0,332.9 L216.0,332.7 L220.0,332.5 L224.0,332.1 L228.0,331.7 L232.0,331.1 L236.0,330.4 L240.0,329.6 L244.0,328.7 L248.0,327.6 L252.0,326.4 L256.0,325.0 L260.0,323.5 L264.0,321.9 L268.0,320.2 L272.0,318.4 L276.0,316.5 L280.0,314.6 L284.0,312.5 L288.0,310.5 L292.0,308.3 L296.0,306.2 L300.0,304.0 L304.0,301.8 L308.0,299.7 L312.0,297.5 L316.0,295.4 L320.0,293.4 L324.0,291.4 L328.0,289.5 L332.0,287.7 L336.0,286.0 L340.0,284.5 L344.0,283.0 L348.0,281.6 L352.0,280.4 L356.0,279.3 L360.0,278.4 L364.0,277.5 L368.0,276.8 L372.0,276.3 L376.0,275.8 L380.0,275.5 L384.0,275.3 L388.0,275.1 L392.0,275.0 L396.0,275.0 L400.0,275.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M400.0,275.0 L560.0,275.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M560.0,275.0 L810.0,295.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="90.0" y="137.0" width="35.0" height="196.0" fill="#f3d38a" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<line x1="90.0" y1="145.2" x2="125.0" y2="145.2" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="153.4" x2="125.0" y2="153.4" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="161.5" x2="125.0" y2="161.5" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="169.7" x2="125.0" y2="169.7" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="177.8" x2="125.0" y2="177.8" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="186.0" x2="125.0" y2="186.0" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="194.2" x2="125.0" y2="194.2" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="202.3" x2="125.0" y2="202.3" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="210.5" x2="125.0" y2="210.5" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="218.7" x2="125.0" y2="218.7" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="226.8" x2="125.0" y2="226.8" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="235.0" x2="125.0" y2="235.0" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="243.2" x2="125.0" y2="243.2" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="251.3" x2="125.0" y2="251.3" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="259.5" x2="125.0" y2="259.5" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="267.7" x2="125.0" y2="267.7" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="275.8" x2="125.0" y2="275.8" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="284.0" x2="125.0" y2="284.0" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="292.2" x2="125.0" y2="292.2" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="300.3" x2="125.0" y2="300.3" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="308.5" x2="125.0" y2="308.5" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="316.6" x2="125.0" y2="316.6" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="90.0" y1="324.8" x2="125.0" y2="324.8" stroke="#a57c1b" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="150.0" y1="137.0" x2="150.0" y2="333.0" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="180.0" y1="137.0" x2="180.0" y2="333.0" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="200.0" y1="137.0" x2="200.0" y2="333.0" stroke="#999" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="400.0" y1="195.0" x2="400.0" y2="275.0" stroke="#999" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="560.0" y1="195.0" x2="560.0" y2="275.0" stroke="#999" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="810.0" y1="175.0" x2="810.0" y2="295.0" stroke="#999" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="810.0" y="155.0" width="260.0" height="160.0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="940.0" y="231.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">6 in inline fan</text>
+<text x="940.0" y="251.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">(body size approximate)</text>
+<path d="M477.6,233.3 L477.7,233.6 L477.8,234.0 L478.2,234.3 L478.7,234.7 L479.3,235.1 L480.1,235.5 L481.0,235.8 L482.0,236.2 L483.2,236.6 L484.5,236.9 L485.9,237.2 L487.4,237.6 L489.0,237.8 L490.7,238.1 L492.5,238.4 L494.3,238.6 L496.2,238.8 L498.1,239.0 L500.1,239.2 L502.0,239.4 L504.0,239.5 L505.9,239.6 L507.9,239.7 L509.7,239.8 L511.6,239.9 L513.4,240.0 L515.1,240.0 L516.7,240.1 L518.3,240.1 L519.7,240.2 L521.1,240.2 L522.3,240.2 L523.4,240.2 L524.4,240.2 L525.2,240.2 L525.9,240.2 L526.4,240.2 L526.8,240.2 L527.1,240.2 L527.1,240.2 L527.1,240.2 L527.1,240.2 L526.8,240.1 L526.5,240.0 L525.9,239.9 L525.3,239.7 L524.5,239.5 L523.6,239.2 L522.5,238.9 L521.3,238.6 L520.0,238.2 L518.6,237.9 L517.1,237.5 L515.5,237.1 L513.9,236.7 L512.1,236.2 L510.3,235.8 L508.5,235.4 L506.6,234.9 L504.7,234.5 L502.7,234.1 L500.8,233.7 L498.9,233.4 L497.0,233.0 L495.1,232.7 L493.3,232.4 L491.6,232.2 L489.9,232.0 L488.2,231.8 L486.7,231.7 L485.2,231.7 L483.9,231.6 L482.7,231.6 L481.6,231.7 L480.6,231.8 L479.7,232.0 L479.0,232.1 L478.4,232.4 L478.0,232.6 L477.7,232.9 L477.6,233.3 Z" fill="#c0392b" stroke="#7b241c" stroke-width="1"/>
+<path d="M420.0,181.0 L420.0,213.0 L406.0,213.0" fill="none" stroke="#1f6fd0" stroke-width="2.5"/>
+<text x="424.0" y="177.0" font-size="12" text-anchor="start" font-weight="normal" fill="#1a1a1a">Pitot-static tube</text>
+<line x1="20.0" y1="195.0" x2="72.0" y2="195.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M72.0,195.0 L63.0,190.0 L63.0,200.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<line x1="20.0" y1="235.0" x2="72.0" y2="235.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M72.0,235.0 L63.0,230.0 L63.0,240.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<line x1="20.0" y1="275.0" x2="72.0" y2="275.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M72.0,275.0 L63.0,270.0 L63.0,280.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<line x1="1076.0" y1="235.0" x2="1130.0" y2="235.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M1130.0,235.0 L1121.0,230.0 L1121.0,240.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<text x="108.0" y="127.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Honeycomb</text>
+<text x="166.0" y="351.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">2 screens</text>
+<text x="300.0" y="127.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Contraction 6:1</text>
+<text x="480.0" y="127.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Test section 4 × 4</text>
+<text x="680.0" y="127.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Diffuser</text>
+<line x1="80.0" y1="371.0" x2="200.0" y2="371.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="80.0" y1="365.0" x2="80.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="200.0" y1="365.0" x2="200.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="140.0" y="389.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">6 in</text>
+<line x1="200.0" y1="371.0" x2="400.0" y2="371.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="200.0" y1="365.0" x2="200.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="400.0" y1="365.0" x2="400.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="300.0" y="389.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">10 in</text>
+<line x1="400.0" y1="371.0" x2="560.0" y2="371.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="400.0" y1="365.0" x2="400.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="560.0" y1="365.0" x2="560.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="480.0" y="389.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">8 in</text>
+<line x1="560.0" y1="371.0" x2="810.0" y2="371.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="560.0" y1="365.0" x2="560.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="810.0" y1="365.0" x2="810.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="685.0" y="389.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">12.5 in</text>
+<line x1="810.0" y1="371.0" x2="1070.0" y2="371.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="810.0" y1="365.0" x2="810.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="1070.0" y1="365.0" x2="1070.0" y2="377.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="940.0" y="389.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">about 13 in</text>
+<line x1="80.0" y1="407.0" x2="1070.0" y2="407.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="80.0" y1="401.0" x2="80.0" y2="413.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="1070.0" y1="401.0" x2="1070.0" y2="413.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="575.0" y="425.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">Overall about 49.5 in (limit 60 in)</text>
+<path d="M80.0,137.0 q-20,0 -20,-20" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M80.0,333.0 q-20,0 -20,20" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="420.0" y1="195.0" x2="470.0" y2="195.0" stroke="#1f6fd0" stroke-width="6" stroke-dasharray=""/>
+<text x="30.0" y="475.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1a1a1a">2. Top view of test section and force balance (balance is a concept)</text>
+<rect x="110.0" y="552.0" width="288.0" height="8.0" fill="#cfe8f7" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<rect x="110.0" y="704.0" width="288.0" height="8.0" fill="#999" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<line x1="40.0" y1="632.0" x2="102.0" y2="632.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M102.0,632.0 L93.0,627.0 L93.0,637.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<rect x="249.5" y="563.0" width="90.0" height="138.0" fill="#e8a39b" stroke="#7b241c" stroke-width="1.5" stroke-dasharray=""/>
+<line x1="272.0" y1="701.0" x2="272.0" y2="770.0" stroke="#333" stroke-width="6" stroke-dasharray=""/>
+<rect x="212.0" y="770.0" width="120.0" height="24.0" fill="#d8d8d8" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="272.0" y="787.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Lift load cell</text>
+<rect x="212.0" y="800.0" width="120.0" height="24.0" fill="#d8d8d8" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="272.0" y="817.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Drag (stretch)</text>
+<rect x="362.0" y="744.0" width="110.0" height="24.0" fill="#fff3cd" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="417.0" y="761.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Counterweight</text>
+<line x1="272.0" y1="756.0" x2="362.0" y2="756.0" stroke="#333" stroke-width="2" stroke-dasharray=""/>
+<text x="254.0" y="544.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Clear side window</text>
+<text x="410.0" y="590.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1a1a1a">Airfoil: 2.5 in chord,</text>
+<text x="410.0" y="608.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1a1a1a">spans the 4 in width</text>
+<text x="410.0" y="640.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1a1a1a">Gap to walls 1 mm or less</text>
+<text x="410.0" y="724.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1a1a1a">Support rod passes through</text>
+<text x="410.0" y="742.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1a1a1a">the side wall; angle set outside</text>
+<line x1="110.0" y1="844.0" x2="398.0" y2="844.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="110.0" y1="838.0" x2="110.0" y2="850.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<line x1="398.0" y1="838.0" x2="398.0" y2="850.0" stroke="#555" stroke-width="1" stroke-dasharray=""/>
+<text x="254.0" y="862.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">8 in</text>
+<text x="640.0" y="475.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1a1a1a">3. Cross-sections (to scale)</text>
+<rect x="700.0" y="521.8" width="176.4" height="176.4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="788.2" y="720.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Inlet 9.8 × 9.8 in</text>
+<rect x="915.0" y="574.0" width="72.0" height="72.0" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="951.0" y="720.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Test 4 × 4 in</text>
+<circle cx="1085" cy="610" r="54" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="1085.0" y="720.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Fan inlet 6 in dia.</text>
+<text x="30.0" y="890.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1a1a1a">4. Instrumentation</text>
+<rect x="80.0" y="920.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="185.0" y="954.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Pitot-static tube</text>
+<rect x="370.0" y="920.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="475.0" y="945.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Pressure sensor</text>
+<text x="475.0" y="965.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">500 Pa differential</text>
+<rect x="80.0" y="1010.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="185.0" y="1035.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Load cells</text>
+<text x="185.0" y="1055.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">lift; drag stretch</text>
+<rect x="370.0" y="1010.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="475.0" y="1044.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">HX711 amplifiers</text>
+<rect x="660.0" y="965.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="765.0" y="990.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Arduino</text>
+<text x="765.0" y="1010.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">reads sensors</text>
+<rect x="930.0" y="965.0" width="210.0" height="58.0" fill="#eef4fb" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray=""/>
+<text x="1035.0" y="990.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Laptop</text>
+<text x="1035.0" y="1010.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a">compare with XFOIL</text>
+<line x1="290.0" y1="949.0" x2="370.0" y2="949.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M370.0,949.0 L361.0,944.0 L361.0,954.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<line x1="290.0" y1="1039.0" x2="370.0" y2="1039.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M370.0,1039.0 L361.0,1034.0 L361.0,1044.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<line x1="870.0" y1="994.0" x2="930.0" y2="994.0" stroke="#1f6fd0" stroke-width="2" stroke-dasharray=""/>
+<path d="M930.0,994.0 L921.0,989.0 L921.0,999.0 Z" fill="#1f6fd0" stroke="#1f6fd0" stroke-width="1"/>
+<path d="M580.0,949.0 L620.0,949.0 L620.0,980.0 L660.0,980.0" fill="none" stroke="#1f6fd0" stroke-width="1.8"/>
+<path d="M580.0,1039.0 L620.0,1039.0 L620.0,1008.0 L660.0,1008.0" fill="none" stroke="#1f6fd0" stroke-width="1.8"/>
+<text x="30.0" y="1130.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1a1a1a">Notes</text>
+<text x="30.0" y="1158.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1a1a1a">Blue arrows on views 1 and 2 show airflow. The fan is at the exit and pulls air through.</text>
+<text x="30.0" y="1182.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1a1a1a">Contraction wall: fifth-order polynomial. Diffuser: 3.4° equivalent conical half-angle (4.6° at the middle of each flat wall).</text>
+<text x="30.0" y="1206.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1a1a1a">Airfoil shown: NACA 0012 at 8°. Rounded inlet lip and sliding pitot slot included. Supports, wall thickness and joints are not drawn.</text>
+<text x="30.0" y="1230.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1a1a1a">Fan speed control, stands and the fan-to-diffuser coupling still need design.</text>
+</svg>
