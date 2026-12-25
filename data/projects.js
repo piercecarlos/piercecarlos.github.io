@@ -214,7 +214,7 @@ window.PROJECTS = [
           "Check the loss budget against the real fan curve and detail the balance.",
           "Optionally, build and test later."
         ],
-        after: "Reference: [1] J. H. Bell and R. D. Mehta, Contraction Design for Small Low-Speed Wind Tunnels, NASA CR-177488, 1988. An AI assistant helped prepare the calculations, layout drawing and this write-up."
+        after: "Reference: [1] J. H. Bell and R. D. Mehta, Contraction Design for Small Low-Speed Wind Tunnels, NASA CR-177488, 1988."
       }
     ],
     results: [
